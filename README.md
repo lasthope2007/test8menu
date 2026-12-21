@@ -54,4 +54,4 @@ npx decap-server
 
 ## دارایی‌ها
 
-عکس‌ها، نشان و محتوای اولیه از پروژه‌های [test7menu](https://github.com/lasthope2007/test7menu) و [test1menu](https://github.com/lasthope2007/test1menu) بازاستفاده شده‌اند. فونت محلی Vazirmatn با مجوز [SIL OFL](assets/fonts/OFL-Vazirmatn.txt) است. توزیع محلی Decap CMS 3.9.0 فقط در مسیر مدیریت بارگیری می‌شود و مجوزهای آن در [admin/vendor](admin/vendor/) قرار دارند.
+عکس‌ها، نشان و محتوای اولیه از پروژه‌های [test7menu](https://github.com/lasthope2007/test7menu) و [test1menu](https://github.com/lasthope2007/test1menu) بازاستفاده شده‌اند. فونت محلی Vazirmatn با مجوز [SIL OFL](assets/fonts/OFL-Vazirmatn.txt) است. Decap CMS 3.9.0 فقط در مسیر مدیریت از jsDelivr بارگیری می‌شود و مرورگر صحت فایل را با SRI بررسی می‌کند. مجوزهای آن در [admin/vendor](admin/vendor/) قرار دارند.

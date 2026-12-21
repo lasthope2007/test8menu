@@ -1,0 +1,618 @@
+{
+  "products": [
+    {
+      "id": "espresso",
+      "nameFa": "اسپرسو",
+      "nameEn": "Espresso",
+      "category": "hot-coffee",
+      "description": "دبل شات متراکم با کرمای طلایی؛ تلخی متعادل و پایانی شکلاتی‌–کرمی که از دانه‌های تازه‌برشته‌ی خودمان می‌آید.",
+      "price": 120000,
+      "image": "assets/images/products/espresso.webp",
+      "available": true,
+      "featured": false,
+      "badge": "محبوب",
+      "ingredients": [
+        "دبل شات اسپرسو",
+        "دانه عربیکا ترکیبی ریشه",
+        "آب تصفیه‌شده"
+      ],
+      "dietary": [
+        "وگان"
+      ],
+      "order": 1,
+      "featuredOrder": 0
+    },
+    {
+      "id": "americano",
+      "nameFa": "آمریکانو",
+      "nameEn": "Americano",
+      "category": "hot-coffee",
+      "description": "اسپرسوی ریشه با آب داغ رقیق شده؛ بدنه‌ای تمیز، تلخی ملایم و رایحه‌ای خوش‌عطر برای صبح‌های آرام.",
+      "price": 145000,
+      "image": "assets/images/products/americano.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "دبل شات اسپرسو",
+        "آب داغ"
+      ],
+      "dietary": [
+        "وگان"
+      ],
+      "order": 2,
+      "featuredOrder": 0
+    },
+    {
+      "id": "latte",
+      "nameFa": "لاته",
+      "nameEn": "Latte",
+      "category": "hot-coffee",
+      "description": "اسپرسوی نرم زیر لایه‌ای از شیر بخارپز مخملی؛ با لاته‌آرتِ روزِ بارِستای ما سرو می‌شود.",
+      "price": 185000,
+      "image": "assets/images/products/latte.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "دبل شات اسپرسو",
+        "شیر تازه بخارپز",
+        "لاته‌آرت دستی"
+      ],
+      "dietary": [
+        "حاوی لبنیات"
+      ],
+      "order": 3,
+      "featuredOrder": 0
+    },
+    {
+      "id": "cappuccino",
+      "nameFa": "کاپوچینو",
+      "nameEn": "Cappuccino",
+      "category": "hot-coffee",
+      "description": "کلاسیک ایتالیایی با فوم پرتراکم و پودر کاکائو؛ تعادل دقیق قهوه، شیر و هوا.",
+      "price": 195000,
+      "image": "assets/images/products/cappuccino.webp",
+      "available": true,
+      "featured": false,
+      "badge": "محبوب",
+      "ingredients": [
+        "اسپرسو",
+        "شیر بخارپز",
+        "فوم شیر",
+        "پودر کاکائو"
+      ],
+      "dietary": [
+        "حاوی لبنیات"
+      ],
+      "order": 4,
+      "featuredOrder": 0
+    },
+    {
+      "id": "mocha",
+      "nameFa": "موکا",
+      "nameEn": "Mocha",
+      "category": "hot-coffee",
+      "description": "میان‌بر شکلاتی و قهوه؛ اسپرسو با شکلات تلخ ۶۰٪ و شیر بخارپز، تاجی از خامه رویش.",
+      "price": 225000,
+      "image": "assets/images/products/mocha.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "اسپرسو",
+        "شکلات تلخ ۶۰٪",
+        "شیر بخارپز",
+        "خامه"
+      ],
+      "dietary": [
+        "حاوی لبنیات"
+      ],
+      "order": 6,
+      "featuredOrder": 0
+    },
+    {
+      "id": "iced-americano",
+      "nameFa": "آیس آمریکانو",
+      "nameEn": "Iced Americano",
+      "category": "cold-coffee",
+      "description": "اسپرسو روی یخ‌های شفاف؛ خنک، صاف و بی‌واسطه — همان طعم، با تردی بیشتر.",
+      "price": 160000,
+      "image": "assets/images/products/iced-americano.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "دبل شات اسپرسو",
+        "آب سرد",
+        "یخ"
+      ],
+      "dietary": [
+        "وگان"
+      ],
+      "order": 1,
+      "featuredOrder": 0
+    },
+    {
+      "id": "iced-latte",
+      "nameFa": "آیس لاته",
+      "nameEn": "Iced Latte",
+      "category": "cold-coffee",
+      "description": "شیر سرد و اسپرسو در لایه‌های آرام؛ نوشیدنیِ همیشه‌درست برای هر ساعت روز.",
+      "price": 220000,
+      "image": "assets/images/products/iced-latte.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "اسپرسو",
+        "شیر سرد",
+        "یخ"
+      ],
+      "dietary": [
+        "حاوی لبنیات"
+      ],
+      "order": 2,
+      "featuredOrder": 0
+    },
+    {
+      "id": "iced-mocha",
+      "nameFa": "آیس موکا",
+      "nameEn": "Iced Mocha",
+      "category": "cold-coffee",
+      "description": "سس شکلات روی دیواره‌ی لیوان، اسپرسو و شیر سرد؛ دسری که نوشیدنی است.",
+      "price": 245000,
+      "image": "assets/images/products/iced-mocha.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "اسپرسو",
+        "سس شکلات",
+        "شیر سرد",
+        "یخ",
+        "خامه"
+      ],
+      "dietary": [
+        "حاوی لبنیات"
+      ],
+      "order": 3,
+      "featuredOrder": 0
+    },
+    {
+      "id": "cold-brew",
+      "nameFa": "کلد برو",
+      "nameEn": "Cold Brew",
+      "category": "cold-coffee",
+      "description": "۱۸ ساعت دم در آب سرد؛ کم‌اسیدی، صاف و شکلاتی — قهوه‌ای برای عاشقان طعم عمیق.",
+      "price": 260000,
+      "image": "assets/images/products/cold-brew.webp",
+      "available": true,
+      "featured": true,
+      "badge": "دم‌آوری سرد",
+      "ingredients": [
+        "دانه درشت‌آسیاب ریشه",
+        "دم‌آوری ۱۸ ساعته در آب سرد",
+        "یخ"
+      ],
+      "dietary": [
+        "وگان"
+      ],
+      "order": 4,
+      "featuredOrder": 3
+    },
+    {
+      "id": "pistachio-latte",
+      "nameFa": "پسته لاته",
+      "nameEn": "Pistachio Latte",
+      "category": "specialty",
+      "description": "امضای ریشه: کرام پسته‌ی ایرانی، اسپرسو و شیر بخارپز با خلال پسته؛ طعمی که هر فصل ثابت می‌ماند.",
+      "price": 320000,
+      "image": "assets/images/products/pistachio-latte.webp",
+      "available": true,
+      "featured": true,
+      "badge": "پیشنهاد کافه",
+      "ingredients": [
+        "کرام پسته ایرانی",
+        "اسپرسو",
+        "شیر بخارپز",
+        "خلال پسته"
+      ],
+      "dietary": [
+        "حاوی لبنیات",
+        "حاوی آجیل"
+      ],
+      "order": 1,
+      "featuredOrder": 1
+    },
+    {
+      "id": "matcha-latte",
+      "nameFa": "ماچا لاته",
+      "nameEn": "Matcha Latte",
+      "category": "specialty",
+      "description": "ماچای ژاپنی با شیر بخارپز؛ خوش‌رنگ، خوش‌عطر و ملایم — بدون تلخی اضافه.",
+      "price": 300000,
+      "image": "assets/images/products/matcha.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "پودر ماچای ژاپنی",
+        "شیر بخارپز"
+      ],
+      "dietary": [
+        "حاوی لبنیات"
+      ],
+      "order": 2,
+      "featuredOrder": 0
+    },
+    {
+      "id": "saffron-latte",
+      "nameFa": "لاته زعفرانی",
+      "nameEn": "Saffron Latte",
+      "category": "specialty",
+      "description": "زعفران قائنات در شیر دم‌شده با اسپرسوی ملایم؛ رنگ طلایی و عطر به‌یادماندنی.",
+      "price": 310000,
+      "image": "assets/images/products/saffron-latte.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "زعفران قائنات",
+        "اسپرسو",
+        "شیر زعفران‌دم"
+      ],
+      "dietary": [
+        "حاوی لبنیات"
+      ],
+      "order": 4,
+      "featuredOrder": 0
+    },
+    {
+      "id": "masala-chai",
+      "nameFa": "چای ماسالا",
+      "nameEn": "Masala Chai",
+      "category": "specialty",
+      "description": "چای سیاه دم‌شده با شیر و ادویه‌های ماسالا روی حرارت ملایم؛ تند، شیرین و آرام‌بخش.",
+      "price": 260000,
+      "image": "assets/images/products/masala-chai.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "چای سیاه",
+        "شیر",
+        "ادویه ماسالا (هل، دارچین، زنجبیل)"
+      ],
+      "dietary": [
+        "حاوی لبنیات"
+      ],
+      "order": 6,
+      "featuredOrder": 0
+    },
+    {
+      "id": "persian-tea",
+      "nameFa": "چای ایرانی",
+      "nameEn": "Persian Black Tea",
+      "category": "tea-herbal",
+      "description": "چای سیاه ایرانی در استکان سنتی، همراه نبات؛ ساده، درست و همیشه آرام‌بخش.",
+      "price": 85000,
+      "image": "assets/images/products/persian-tea.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "چای سیاه ایرانی",
+        "نبات"
+      ],
+      "dietary": [
+        "وگان"
+      ],
+      "order": 1,
+      "featuredOrder": 0
+    },
+    {
+      "id": "green-tea",
+      "nameFa": "چای سبز",
+      "nameEn": "Green Tea",
+      "category": "tea-herbal",
+      "description": "برگ‌های سبز تازه با آب ۸۰ درجه دم می‌شوند؛ رنگی روشن و طعمی پاک.",
+      "price": 90000,
+      "image": "assets/images/products/green-tea.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "برگ چای سبز",
+        "آب ۸۰ درجه"
+      ],
+      "dietary": [
+        "وگان"
+      ],
+      "order": 2,
+      "featuredOrder": 0
+    },
+    {
+      "id": "rose-tea",
+      "nameFa": "دمنوش گل‌محمدی",
+      "nameEn": "Rosebud Tea",
+      "category": "tea-herbal",
+      "description": "غنچه‌های گل‌محمدی کاشان در آب داغ؛ عطر بهار روی میز شما.",
+      "price": 120000,
+      "image": "assets/images/products/rose-tea.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "غنچه گل‌محمدی کاشان"
+      ],
+      "dietary": [
+        "وگان",
+        "بدون کافئین"
+      ],
+      "order": 4,
+      "featuredOrder": 0
+    },
+    {
+      "id": "basque-cheesecake",
+      "nameFa": "چیزکیک سن‌سباستین",
+      "nameEn": "Basque Cheesecake",
+      "category": "dessert",
+      "description": "برشته از بیرون، کرمی از داخل؛ چیزکیک سن‌سباستینِ خانگی که هر روز صبح تازه پخته می‌شود.",
+      "price": 295000,
+      "image": "assets/images/products/cheesecake.webp",
+      "available": true,
+      "featured": true,
+      "badge": "محبوب",
+      "ingredients": [
+        "پنیر خامه‌ای",
+        "خامه",
+        "تخم‌مرغ",
+        "شکر"
+      ],
+      "dietary": [
+        "گیاهی",
+        "حاوی لبنیات",
+        "حاوی تخم‌مرغ"
+      ],
+      "order": 1,
+      "featuredOrder": 2
+    },
+    {
+      "id": "brownie",
+      "nameFa": "براونی شکلاتی",
+      "nameEn": "Chocolate Brownie",
+      "category": "dessert",
+      "description": "براونی گرم با شکلات ۷۰٪ و گردوی تازه؛ لبه‌های ترد و قلبِ خیس‌شکلاتی.",
+      "price": 225000,
+      "image": "assets/images/products/brownie.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "شکلات تلخ ۷۰٪",
+        "کره",
+        "گردوی تازه",
+        "تخم‌مرغ"
+      ],
+      "dietary": [
+        "گیاهی",
+        "حاوی آجیل",
+        "حاوی گلوتن",
+        "حاوی تخم‌مرغ"
+      ],
+      "order": 2,
+      "featuredOrder": 0
+    },
+    {
+      "id": "tiramisu",
+      "nameFa": "تیرامیسو",
+      "nameEn": "Tiramisu",
+      "category": "dessert",
+      "description": "لایه‌های ماسکارپونه و بیسکویت آغشته به اسپرسو؛ کلاسیک ایتالیایی با دستور خودمان.",
+      "price": 295000,
+      "image": "assets/images/products/tiramisu.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "بیسکویت ساوویاردی",
+        "ماسکارپونه",
+        "اسپرسو",
+        "کاکائو"
+      ],
+      "dietary": [
+        "گیاهی",
+        "حاوی لبنیات",
+        "حاوی تخم‌مرغ",
+        "حاوی گلوتن"
+      ],
+      "order": 5,
+      "featuredOrder": 0
+    },
+    {
+      "id": "carrot-cake",
+      "nameFa": "کیک هویج",
+      "nameEn": "Carrot Cake",
+      "category": "dessert",
+      "description": "کیک هویج پرادویه با فراستینگ پنیر خامه‌ای و گردو؛ خانگی و بی‌ادعا.",
+      "price": 245000,
+      "image": "assets/images/products/carrot-cake.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "هویج تازه",
+        "آرد",
+        "گردو",
+        "فراستینگ پنیر خامه‌ای"
+      ],
+      "dietary": [
+        "گیاهی",
+        "حاوی گلوتن",
+        "حاوی لبنیات",
+        "حاوی تخم‌مرغ",
+        "حاوی آجیل"
+      ],
+      "order": 6,
+      "featuredOrder": 0
+    },
+    {
+      "id": "avocado-toast",
+      "nameFa": "تست آووکادو",
+      "nameEn": "Avocado Toast",
+      "category": "breakfast",
+      "description": "نان خمیرترش برشته با آووکادو، تخم‌مرغ عسلی و روغن زیتون؛ صبحانه‌ای سبز و سیرکننده.",
+      "price": 385000,
+      "image": "assets/images/products/avocado-toast.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "نان خمیرترش",
+        "آووکادو",
+        "تخم‌مرغ عسلی",
+        "روغن زیتون",
+        "دانه‌های مخلوط"
+      ],
+      "dietary": [
+        "گیاهی",
+        "حاوی تخم‌مرغ",
+        "حاوی گلوتن"
+      ],
+      "order": 1,
+      "featuredOrder": 0
+    },
+    {
+      "id": "egg-croissant",
+      "nameFa": "کروسان تخم‌مرغ",
+      "nameEn": "Egg Croissant",
+      "category": "breakfast",
+      "description": "کروسان کره‌ای با تخم‌مرغ همزده و پنیر گودای ذوب‌شده؛ صبحانه‌ای که تا ظهر همراهتان است.",
+      "price": 320000,
+      "image": "assets/images/products/egg-croissant.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "کروسان کره‌ای",
+        "تخم‌مرغ همزده",
+        "پنیر گودا",
+        "پیازچه"
+      ],
+      "dietary": [
+        "گیاهی",
+        "حاوی تخم‌مرغ",
+        "حاوی لبنیات",
+        "حاوی گلوتن"
+      ],
+      "order": 2,
+      "featuredOrder": 0
+    },
+    {
+      "id": "chicken-sandwich",
+      "nameFa": "ساندویچ مرغ",
+      "nameEn": "Chicken Sandwich",
+      "category": "sandwiches",
+      "description": "فیله مرغ گریل با پستو، موزارلا و کاهو در نان فوکاچای تازه؛ گرم، آبدار و سیرکننده.",
+      "price": 420000,
+      "image": "assets/images/products/sandwich.webp",
+      "available": true,
+      "featured": false,
+      "badge": "",
+      "ingredients": [
+        "نان فوکاچا",
+        "فیله مرغ گریل",
+        "سس پستو",
+        "موزارلا",
+        "کاهو"
+      ],
+      "dietary": [
+        "حاوی گلوتن",
+        "حاوی لبنیات"
+      ],
+      "order": 1,
+      "featuredOrder": 0
+    },
+    {
+      "id": "cinnamon-tea",
+      "nameFa": "چای دارچین",
+      "nameEn": "Cinnamon Tea",
+      "category": "tea-herbal",
+      "description": "چای سیاه دم‌کشیده با چوب دارچین و پرتقال؛ عطری گرم که خانه را یادآوری می‌کند.",
+      "price": 110000,
+      "image": "assets/images/products/cinnamon-tea.webp",
+      "available": true,
+      "featured": false,
+      "featuredOrder": 0,
+      "badge": "",
+      "ingredients": [],
+      "dietary": [],
+      "order": 50
+    },
+    {
+      "id": "pancakes",
+      "nameFa": "پنکیک",
+      "nameEn": "Pancakes",
+      "category": "breakfast",
+      "description": "سه لایه پنکیک مخملی با عسل، کره و موز؛ به انتخاب شما با سس شکلات یا توت‌فرنگی.",
+      "price": 220000,
+      "image": "assets/images/products/pancakes.webp",
+      "available": true,
+      "featured": false,
+      "featuredOrder": 0,
+      "badge": "",
+      "ingredients": [],
+      "dietary": [],
+      "order": 50
+    },
+    {
+      "id": "special-omelet",
+      "nameFa": "املت مخصوص",
+      "nameEn": "Persian Omelette",
+      "category": "breakfast",
+      "description": "املت سه‌تخم‌مرغ با پنیر، قارچ و فلفل دلمه؛ سرو با نان تست گرم و کره.",
+      "price": 210000,
+      "image": "assets/images/products/special-omelet.webp",
+      "available": true,
+      "featured": false,
+      "featuredOrder": 0,
+      "badge": "",
+      "ingredients": [],
+      "dietary": [],
+      "order": 50
+    },
+    {
+      "id": "french-fries",
+      "nameFa": "سیب‌زمینی سرخ‌کرده",
+      "nameEn": "French Fries",
+      "category": "sandwiches",
+      "description": "سیب‌زمینی برشته با نمک دریایی و سس مخصوص رُست؛ ترد و خوش‌مزه.",
+      "price": 180000,
+      "image": "assets/images/products/french-fries.webp",
+      "available": true,
+      "featured": false,
+      "featuredOrder": 0,
+      "badge": "",
+      "ingredients": [],
+      "dietary": [],
+      "order": 50
+    },
+    {
+      "id": "cheese-mushroom-toast",
+      "nameFa": "تست پنیر و قارچ",
+      "nameEn": "Mushroom & Cheese Toast",
+      "category": "sandwiches",
+      "description": "نان تست روستایی با پنیر چدار، قارچ تفت‌داده و آویشن؛ گرم و لذیذ.",
+      "price": 195000,
+      "image": "assets/images/products/cheese-mushroom-toast.webp",
+      "available": true,
+      "featured": false,
+      "featuredOrder": 0,
+      "badge": "",
+      "ingredients": [],
+      "dietary": [],
+      "order": 50
+    }
+  ]
+}

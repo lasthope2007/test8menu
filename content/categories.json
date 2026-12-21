@@ -1,0 +1,53 @@
+{
+  "categories": [
+    {
+      "slug": "hot-coffee",
+      "name": "قهوه گرم",
+      "description": "اسپرسوبار ما با دانه‌های تازه‌برشته؛ از شات خالص تا لاته‌های مخملی.",
+      "order": 1,
+      "visible": true
+    },
+    {
+      "slug": "cold-coffee",
+      "name": "قهوه سرد",
+      "description": "خنکیِ شفاف یخ و طعم عمیق قهوه؛ برای روزهای گرم و حال‌های تازه.",
+      "order": 2,
+      "visible": true
+    },
+    {
+      "slug": "specialty",
+      "name": "نوشیدنی‌های ویژه",
+      "description": "امضاهای ریشه؛ ترکیب‌هایی که فقط اینجا پیدا می‌کنید.",
+      "order": 3,
+      "visible": true
+    },
+    {
+      "slug": "tea-herbal",
+      "name": "چای و دمنوش",
+      "description": "چای ایرانی و دمنوش‌های خانگی؛ آرامش در یک استکان.",
+      "order": 4,
+      "visible": true
+    },
+    {
+      "slug": "dessert",
+      "name": "کیک و دسر",
+      "description": "دسرهای خانگیِ روزانه؛ از چیزکیک سوخته تا کروسان کره‌ای.",
+      "order": 5,
+      "visible": true
+    },
+    {
+      "slug": "breakfast",
+      "name": "صبحانه",
+      "description": "شروعی تازه؛ صبحانه تا ساعت ۱۲ ظهر سرو می‌شود.",
+      "order": 6,
+      "visible": true
+    },
+    {
+      "slug": "sandwiches",
+      "name": "میان‌وعده",
+      "description": "گرم و سیرکننده؛ برای وقفه‌ای که لایق شماست.",
+      "order": 7,
+      "visible": true
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+backend:
+  name: github
+  repo: lasthope2007/test8menu
+  branch: main
+  auth_scope: public_repo
+  # Uncomment and set the deployed proxy's HTTPS origin to enable GitHub sign-in.
+  # base_url: https://your-proxy.example
+  auth_endpoint: auth
+
+local_backend: true
+site_url: https://lasthope2007.github.io/test8menu/
+display_url: https://lasthope2007.github.io/test8menu/
+logo_url: ../assets/images/brand/logo.svg
+media_folder: assets/images/products
+public_folder: /assets/images/products
+
+collections:
+  - name: products
+    label: محصولات
+    files:
+      - name: menu
+        label: فهرست محصولات
+        file: content/products.json
+        format: json
+        editor: { preview: false }
+        fields:
+          - name: products
+            label: محصولات
+            label_singular: محصول
+            widget: list
+            summary: "{{fields.nameFa}}"
+            collapsed: true
+            required: false
+            fields:
+              - { name: nameFa, label: نام فارسی, widget: string }
+              - { name: nameEn, label: نام انگلیسی, widget: string, required: false }
+              - { name: id, label: شناسهٔ داخلی اختیاری, widget: string, required: false }
+              - name: category
+                label: دسته
+                widget: relation
+                collection: categories
+                file: categories
+                search_fields: ["categories.*.name"]
+                display_fields: ["categories.*.name"]
+                value_field: "categories.*.slug"
+              - { name: description, label: توضیحات, widget: text }
+              - { name: price, label: قیمت به تومان, widget: number, value_type: int, min: 0 }
+              - { name: image, label: تصویر, widget: image, choose_url: false }
+              - { name: ingredients, label: ترکیبات, widget: list, required: false, field: { label: ترکیب, name: ingredient, widget: string } }
+              - { name: dietary, label: اطلاعات غذایی, widget: list, required: false, field: { label: مورد, name: note, widget: string } }
+              - { name: available, label: نمایش در منو, widget: boolean, default: true }
+              - { name: badge, label: نشان محصول, widget: string, required: false }
+              - { name: featured, label: پیشنهاد کافه, widget: boolean, default: false }
+              - { name: featuredOrder, label: ترتیب در پیشنهادها, widget: number, value_type: int, min: 0, default: 0 }
+              - { name: order, label: ترتیب در دسته, widget: number, value_type: int, min: 0, default: 50 }
+  - name: categories
+    label: دسته‌بندی
+    files:
+      - name: categories
+        label: دسته‌های منو
+        file: content/categories.json
+        format: json
+        editor: { preview: false }
+        fields:
+          - name: categories
+            label: دسته‌ها
+            label_singular: دسته
+            widget: list
+            summary: "{{fields.name}}"
+            collapsed: true
+            fields:
+              - { name: name, label: نام, widget: string }
+              - name: slug
+                label: شناسهٔ ثابت
+                widget: string
+                hint: شناسهٔ دسته‌های موجود را پس از ثبت محصول تغییر ندهید.
+                pattern: ['^[a-z0-9]+(?:-[a-z0-9]+)*$', 'حروف کوچک انگلیسی، رقم و خط تیره']
+              - { name: description, label: توضیحات, widget: text, required: false }
+              - { name: order, label: ترتیب, widget: number, value_type: int, min: 0, default: 50 }
+              - { name: visible, label: نمایش دسته, widget: boolean, default: true }
+  - name: settings
+    label: اطلاعات کافه
+    media_folder: /assets/images/brand
+    public_folder: /assets/images/brand
+    files:
+      - name: cafe
+        label: نام و مشخصات کافه
+        file: content/settings.json
+        format: json
+        editor: { preview: false }
+        fields:
+          - { name: nameFa, label: نام کافه, widget: string }
+          - { name: logo, label: لوگو, widget: image, choose_url: false }
+          - { name: heroTitle, label: تیتر ورودی, widget: string }
+          - { name: heroSubtitle, label: پیام خوشامدگویی, widget: text }
+          - { name: heroImage, label: عکس ورودی, widget: image, choose_url: false }
+          - { name: heroImageSmall, label: نسخهٔ کوچک همان عکس, widget: image, choose_url: false, required: false }
+          - { name: heroImageAlt, label: شرح عکس برای صفحه‌خوان, widget: string }
+          - { name: address, label: نشانی, widget: string, required: false }
+          - { name: phoneDisplay, label: شمارهٔ تماس نمایشی, widget: string, required: false }
+          - { name: phoneHref, label: شمارهٔ تماس با ارقام انگلیسی, widget: string, required: false }
+          - name: hours
+            label: ساعت‌های کاری
+            label_singular: بازهٔ کاری
+            widget: list
+            required: false
+            fields:
+              - { name: days, label: روزها, widget: string }
+              - { name: time, label: ساعت, widget: string }
